@@ -109,19 +109,6 @@ a.shot:hover img {
     opacity: 0.85;
 }
 
-.placeholder {
-    display: grid;
-    place-items: center;
-    padding: 24px;
-}
-
-.placeholder code {
-    padding: 10px 16px;
-    border-radius: 6px;
-    background: var(--panel);
-    font: 0.9rem ui-monospace, 'SF Mono', Menlo, monospace;
-}
-
 .project h2 {
     margin: 18px 20px 6px;
     font-size: 1.2rem;
@@ -148,6 +135,43 @@ a.shot:hover img {
     padding: 12px 20px 18px;
     margin-left: 0;
     margin-right: 0;
+}
+
+/* wiscalc.com: across the whole grid, with the screenshot beside the text when there's room */
+.featured {
+    grid-column: 1 / -1;
+}
+
+.featured h2 {
+    font-size: 1.45rem;
+}
+
+@media (min-width: 900px) {
+    .featured {
+        display: grid;
+        grid-template-columns: 3fr 2fr;
+        grid-template-rows: auto auto 1fr;
+    }
+
+    .featured .shot {
+        grid-row: 1 / -1;
+        border-bottom: 0;
+        border-right: 1px solid var(--line);
+    }
+
+    .featured h2 {
+        margin: 32px 28px 10px;
+    }
+
+    .featured p {
+        margin: 0 28px 12px;
+        font-size: 1.05rem;
+    }
+
+    .featured .links {
+        align-self: end;
+        padding: 12px 28px 28px;
+    }
 }
 
 @media (prefers-reduced-motion: reduce) {

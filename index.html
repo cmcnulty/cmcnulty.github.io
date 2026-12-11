@@ -3,10 +3,10 @@
     <head>
         <meta charset="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <title>Charles McNulty: open-source packages</title>
+        <title>Charles McNulty: wiscalc.com and open-source packages</title>
         <meta
             name="description"
-            content="Open-source JavaScript and TypeScript packages by Charles McNulty: chart accessibility, regression, and financial calculators."
+            content="wiscalc.com, a free Wisconsin Retirement System pension calculator, and open-source JavaScript and TypeScript packages by Charles McNulty: chart accessibility, regression, and financial calculators."
         />
         <link rel="stylesheet" href="style.css" />
     </head>
@@ -14,8 +14,9 @@
         <header>
             <h1>Charles McNulty</h1>
             <p class="lede">
-                Open-source JavaScript and TypeScript packages: accessible charts, regression, and calculators for
-                retirement and savings.
+                <a href="https://www.wiscalc.com/">wiscalc.com</a>, a free pension calculator for Wisconsin public
+                employees, and the open-source JavaScript and TypeScript packages behind it: accessible charts,
+                regression, and calculators for retirement and savings.
             </p>
             <p class="meta">
                 Madison, WI · <a href="https://github.com/cmcnulty">github.com/cmcnulty</a> ·
@@ -25,6 +26,24 @@
 
         <main>
             <ul class="projects">
+                <li class="project featured">
+                    <a class="shot" href="https://www.wiscalc.com/" tabindex="-1" aria-hidden="true">
+                        <picture>
+                            <source srcset="images/wiscalc-dark.jpg" media="(prefers-color-scheme: dark)" />
+                            <img src="images/wiscalc-light.jpg" alt="" width="800" height="500" loading="lazy" />
+                        </picture>
+                    </a>
+                    <h2><a href="https://www.wiscalc.com/">wiscalc.com</a></h2>
+                    <p>
+                        A free Wisconsin Retirement System pension calculator: compare retirement ages, annuity options
+                        and Social Security side by side, with no sign-up, in English, Spanish and Hmong. Its charts,
+                        sliders and Social Security estimates come from the packages here.
+                    </p>
+                    <p class="links">
+                        <a href="https://www.wiscalc.com/">Visit the site</a>
+                    </p>
+                </li>
+
                 <li class="project">
                     <a class="shot" href="https://cmcnulty.github.io/chart2text/" tabindex="-1" aria-hidden="true">
                         <picture>
@@ -104,11 +123,28 @@
                 </li>
 
                 <li class="project">
-                    <div class="shot placeholder" aria-hidden="true">
-                        <code>npm install<br />social-security-calculator</code>
-                    </div>
+                    <a
+                        class="shot"
+                        href="https://cmcnulty.github.io/SocialSecurityCalculator/"
+                        tabindex="-1"
+                        aria-hidden="true"
+                    >
+                        <picture>
+                            <source
+                                srcset="images/SocialSecurityCalculator-dark.jpg"
+                                media="(prefers-color-scheme: dark)"
+                            />
+                            <img
+                                src="images/SocialSecurityCalculator-light.jpg"
+                                alt=""
+                                width="800"
+                                height="500"
+                                loading="lazy"
+                            />
+                        </picture>
+                    </a>
                     <h2>
-                        <a href="https://github.com/cmcnulty/SocialSecurityCalculator">social-security-calculator</a>
+                        <a href="https://cmcnulty.github.io/SocialSecurityCalculator/">social-security-calculator</a>
                     </h2>
                     <p>
                         Social Security retirement benefits from an earnings history, with the SSA's formulas: indexed
@@ -116,21 +152,26 @@
                         retirement.
                     </p>
                     <p class="links">
+                        <a href="https://cmcnulty.github.io/SocialSecurityCalculator/">Demo</a>
                         <a href="https://github.com/cmcnulty/SocialSecurityCalculator">Source</a>
                         <a href="https://www.npmjs.com/package/social-security-calculator">npm</a>
                     </p>
                 </li>
 
                 <li class="project">
-                    <div class="shot placeholder" aria-hidden="true">
-                        <code>npm install<br />scroll-safe-slider</code>
-                    </div>
-                    <h2><a href="https://github.com/cmcnulty/scroll-safe-slider">scroll-safe-slider</a></h2>
+                    <a class="shot" href="https://cmcnulty.github.io/scroll-safe-slider/" tabindex="-1" aria-hidden="true">
+                        <picture>
+                            <source srcset="images/scroll-safe-slider-dark.jpg" media="(prefers-color-scheme: dark)" />
+                            <img src="images/scroll-safe-slider-light.jpg" alt="" width="800" height="500" loading="lazy" />
+                        </picture>
+                    </a>
+                    <h2><a href="https://cmcnulty.github.io/scroll-safe-slider/">scroll-safe-slider</a></h2>
                     <p>
                         A range slider web component that tells a swipe to scroll the page from a drag of the slider,
                         by the angle of the touch. It has keyboard navigation and flexible styling.
                     </p>
                     <p class="links">
+                        <a href="https://cmcnulty.github.io/scroll-safe-slider/">Demo</a>
                         <a href="https://github.com/cmcnulty/scroll-safe-slider">Source</a>
                         <a href="https://www.npmjs.com/package/scroll-safe-slider">npm</a>
                     </p>
